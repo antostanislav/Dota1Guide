@@ -50,13 +50,6 @@ Skill builds, item builds and tips for every hero, plus a full item and shop ref
 
 ---
 
-## Getting started
-
-### Requirements
-
-- Windows 10 or Windows 11 (64-bit)
-- [Microsoft Visual C++ Redistributable (x64)](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist). Most PCs already have it.
-
 ### Install and run
 
 1. Download the latest release ZIP from the **[Releases](../../releases)** page.
@@ -213,52 +206,6 @@ When you click a link on a page (for example an item on a hero page), the app sw
 | | About | Version and number of heroes, items and shops |
 
 ---
-
-## Customizing the guide
-
-All guide text and pictures are plain files in the `Data` folder, so you can change them yourself. After saving any change, press **F5** in the app to see it.
-
-### Edit the text
-Choose **File → Open Data folder** and open the files with Notepad or any text editor (save as UTF-8):
-
-| File | Contents |
-|---|---|
-| `heroes_str.txt` | Strength heroes |
-| `heroes_agi.txt` | Agility heroes |
-| `heroes_int.txt` | Intelligence heroes |
-| `items.txt` | Items |
-| `shops.txt` | Shops, vendors and locations |
-| `basics.html` | The Basics page |
-
-### Add or replace pictures
-Choose **File → Open Images folder** and drop in a PNG, JPG, GIF or BMP file with the right name:
-
-```
-img\heroes\<hero id>.png              e.g. antimage.png
-img\abilities\<hero id>_<1-4>.png     e.g. antimage_2.png  (Blink)
-img\items\<item id>.png               e.g. power_treads.png
-```
-
-If a picture is missing, the app shows a colored placeholder icon instead, so the guide still works.
-
----
-
-## Troubleshooting
-
-| Problem | Solution |
-|---|---|
-| The right panel says data is missing | Put the `Data` folder in the same folder as `DotaGuide.exe`. |
-| The app does not start and mentions a missing DLL (for example `mfc140u.dll`) | Install the [Microsoft Visual C++ Redistributable (x64)](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist). |
-| My changes to a text file or picture don't show | Press **F5** to reload. |
-| A hero or item shows a plain colored icon | Its picture file is missing. See [Add or replace pictures](#add-or-replace-pictures). |
-
----
-
-## Credits
-
-- Game data comes from the **DotA v6.85k Allstars** map.
-- Hero, ability and item artwork belongs to **Blizzard Entertainment**, **IceFrog**, **DracoL1ch** and the DotA community, and is included for personal, non-commercial use only.
-- Skill orders, item builds and tips are strategy advice. They are valid in 6.85k, but they are not the only way to play.
 
 ## ❤️ Support This Project
 
