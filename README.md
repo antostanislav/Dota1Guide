@@ -260,8 +260,29 @@ If a picture is missing, the app shows a colored placeholder icon instead, so th
 - Hero, ability and item artwork belongs to **Blizzard Entertainment**, **IceFrog**, **DracoL1ch** and the DotA community, and is included for personal, non-commercial use only.
 - Skill orders, item builds and tips are strategy advice. They are valid in 6.85k, but they are not the only way to play.
 
-<div align="center">
+## ❤️ Support This Project
 
-**GL HF!**
+If you find this project useful, please consider supporting its continued development.
 
-</div>
+### 💰 Cryptocurrency Donations
+
+You can support this project using USDT:
+
+| Network | Cryptocurrency | Wallet Address |
+|---|---|---|
+| TRON (TRC-20) | USDT | `TQTg6FQaV76rBvVmccnGA2h1jHqmxxfjNP` |
+| Ethereum (ERC-20) | USDT | `0xa0abf0c6e07bf2d9749d89d037d74220908321c4` |
+
+**Important:** Please ensure you select the correct network when sending donations. Sending funds through an unsupported network may result in permanent loss.
+
+### ⭐ Other Ways to Support
+
+- ⭐ Give this repository a Star.
+- 🔀 Share this project with other developers.
+- 🐛 Report bugs and suggest improvements.
+- 🤝 Contribute code through Pull Requests.
+- 📢 Help spread the word about this project.
+
+**Thank you for supporting open-source development!**
+
+Your generosity makes a difference. ❤️
