@@ -217,8 +217,8 @@ You can support this project using USDT:
 
 | Network | Cryptocurrency | Wallet Address |
 |---|---|---|
-| TRON (TRC-20) | USDT | `TQTg6FQaV76rBvVmccnGA2h1jHqmxxfjNP` |
-| Ethereum (ERC-20) | USDT | `0xa0abf0c6e07bf2d9749d89d037d74220908321c4` |
+| TRON (TRC-20) | USDT | `TNbcbgKBS7EfPZEAQohc4Tsga1aWgNDd5k` |
+| Ethereum (ERC-20) | USDT | `0x0420646accc9de9bb56df8b7a80744353b1ffff7` |
 
 **Important:** Please ensure you select the correct network when sending donations. Sending funds through an unsupported network may result in permanent loss.
 
